@@ -1,20 +1,20 @@
 {
-  "name": "f90nml",
-  "package": "f90nml",
-  "version": "1.0.0",
-  "title": "مكتبة f90nml — مكتبة f90nml للغة APL للغة APL",
-  "description": "مكتبة f90nml للغة APL. كلمات عربية للغة APL تلف حزمة f90nml.",
-  "entry": "f90nml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "f90nml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "f90nml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-f90nml"
+ "name": "f90nml",
+ "package": "f90nml",
+ "version": "1.0.0",
+ "title": "مكتبة f90nml للغة APL",
+ "description": "مكتبة f90nml للغة APL. كلمات عربية للغة APL تلف حزمة f90nml.",
+ "entry": "f90nml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "f90nml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "f90nml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-f90nml"
 }
