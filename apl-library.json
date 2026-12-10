@@ -3,7 +3,7 @@
  "package": "f90nml",
  "version": "1.0.0",
  "title": "مكتبة f90nml للغة APL",
- "description": "مكتبة f90nml للغة APL. كلمات عربية للغة APL تلف حزمة f90nml.",
+ "description": "قراءة ملفات namelist في Fortran وكتابتها بأسماء عربية: القراءة والكتابة والتعديل.",
  "entry": "f90nml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
