@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة f90nml للغة APL
 
 مكتبة f90nml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `f90nml`.
